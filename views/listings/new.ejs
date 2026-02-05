@@ -1,0 +1,71 @@
+<% layout("/Layout/boilerplate")%>
+   <div class="row">
+    <h3>Create New Listing</h3>
+    <br><br>
+    <form method="POST" 
+    action="/listings" enctype="multipart/form-data"
+    novalidate class="needs-validation" >
+    
+      
+    <div class="col-8 offset-2">
+        <div class="mb-3">        
+            <label for="title" class="form-label">Title</label>
+
+            <input name="listing[title]" placeholder="title dedo" type="text" class="form-control" required>
+            <div class="valid-feedback">Aww.. title looks so good</div>
+        </div>
+
+    
+    
+    <div class="mb-3">
+    <label for="description" class="form-label">Description</label>
+
+    <textarea name="listing[description]"  class="form-control" required></textarea> 
+    <div class="invalid-feedback">plz fill the description box </div>
+    </div>
+    
+
+    <div class="mb-3">
+        <label for="image" class="form-label">Add a Image</label>
+
+        <input type="file" name="image"  type="text" class="form-control" required>
+    </div>
+    
+   <div class="row">
+    <div class="mb-3 col-md-4">
+        <label for="price" class="form-label">Price</label>
+
+        <input name="listing[price]"  placeholder="150" class ="form-control" required>
+        <div class="invalid-feedback">insert a proper price</div>
+    </div>
+   
+ 
+    <div class="mb-3  col-md-8">
+        <label for="country" class="form-label">Country</label>
+        <input name="listing[country]" placeholder="livik" type="text" class="form-control" required>
+        <div class="invalid-feedback">enter a country name </div>
+
+    </div>
+    </div>
+   
+   
+   
+    <div class="mb-3">
+        <label for="location" class="form-label">Location</label>
+        <input name="listing[location]" placeholder="crabgrass"  type="text" class="form-control" required>
+        <div class="invalid-feedback">location add karo</div>
+    </div>
+    </div>
+
+   
+
+    <button class="btn btn-dark">Add</button>
+    <br><br>
+
+
+
+    </form>
+    </div>
+
+    
+

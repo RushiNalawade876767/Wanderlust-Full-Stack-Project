@@ -1,0 +1,127 @@
+body{
+    font-family:"Plus Jakarta Sans",sans-serif !important;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+
+    
+    
+} 
+.container{
+    flex:1;
+}
+ .navbar{
+    height:3rem;
+    background-color: white;
+ }
+ .fa-compass {
+    color:#fe424d;
+    font-size:2rem;
+}
+
+.nav-link{
+    color:#222 !important;
+}
+.f-info-links a{
+    text-decoration:none;
+    color:#222222
+}
+.f-info-links a:hover{
+    text-decoration: underline;
+}
+
+.f-info-links,.f-info-socials,.f-info-brand{
+    width:100%;
+    display:flex;
+    justify-content: center;
+    
+    align-items:center;
+    
+    
+    
+
+}
+
+    
+
+
+.f-info-socials i{
+    font-size:1.3rem;
+    margin-right:1rem;
+    
+}
+.f-info{
+    text-align: center;
+    height:8rem;
+    display:flex;
+    background-color: silver;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:space-evenly;
+    
+
+}
+/* //cards// */
+.listing-card{
+    border:none !important;
+    margin-bottom:2 rem;
+}
+
+.card-img-top{
+ 
+border-radius:1rem !important;
+width:100% !important;
+
+
+}
+.card-body {
+    padding:0  !important;
+    
+
+}
+.card-text p{
+    font-weight:400 !important;
+    
+
+}
+.listing-link{
+text-decoration: none;
+}
+/* card effect */
+.card-img-overlay{
+    opacity:0;
+}
+.card-img-overlay:hover{
+    opacity:0.1;
+    background-color: white;
+}
+
+
+/* edit.ejs */
+.edit-btn{
+    background-color: red !important;
+    border:none !important;
+}
+
+/* show.ejs */
+.show-img{
+    height:30vh;
+
+}
+.dlt-btn{
+    
+    border:none !important;
+}
+.btns{
+
+display:flex;
+}
+.show-card{
+    padding-right: 0;
+    padding-left: 0;
+}
+
+.style{
+    text-decoration: underline;
+    color: black;
+}
